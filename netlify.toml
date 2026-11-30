@@ -1,0 +1,5 @@
+# This repository is a plain static site: there is no package.json, framework,
+# or build step. Netlify publishes the repository root as-is.
+[build]
+  publish = "."
+  command = ""
